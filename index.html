@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML & CSS Practice</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 30px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    /* Each practice section */
+    .section {
+      margin-bottom: 60px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: #555;
+      border-left: 4px solid #333;
+      padding-left: 10px;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+
+    /* ========================
+       1. PROFILE CARD
+    ======================== */
+    .profile-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 24px;
+      width: 220px;
+      text-align: center;
+    }
+
+    .profile-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .profile-card h3 {
+      margin: 12px 0 4px;
+      font-size: 16px;
+    }
+
+    .profile-card p {
+      color: #888;
+      font-size: 13px;
+      margin: 0 0 16px;
+    }
+
+    .profile-card button {
+      background-color: #333;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+
+    /* ========================
+       2. PRODUCT CARD
+    ======================== */
+    .product-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 200px;
+      overflow: hidden;
+    }
+
+    .product-card .product-image {
+      width: 100%;
+      height: 140px;
+      background-color: #f0e6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+    }
+
+    .product-card .product-info {
+      padding: 14px;
+    }
+
+    .product-card h3 {
+      font-size: 15px;
+      margin: 0 0 6px;
+    }
+
+    .product-card .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #e44d26;
+      margin: 0 0 10px;
+    }
+
+    .product-card button {
+      width: 100%;
+      padding: 8px;
+      background-color: #e44d26;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+
+    /* ========================
+       3. BLOG POST CARD
+    ======================== */
+    .blog-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 260px;
+      overflow: hidden;
+    }
+
+    .blog-card .blog-image {
+      width: 100%;
+      height: 130px;
+      background-color: #d0eaff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+    }
+
+    .blog-card .blog-info {
+      padding: 14px;
+    }
+
+    .blog-card .tag {
+      font-size: 11px;
+      color: #0077cc;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .blog-card h3 {
+      font-size: 15px;
+      margin: 0 0 8px;
+      line-height: 1.4;
+    }
+
+    .blog-card .meta {
+      font-size: 12px;
+      color: #aaa;
+    }
+
+
+    /* ========================
+       4. PRICING CARD
+    ======================== */
+    .pricing-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 24px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .pricing-card.highlight {
+      background-color: #1a1a2e;
+      color: white;
+      border-color: #1a1a2e;
+    }
+
+    .pricing-card .plan {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .pricing-card.highlight .plan {
+      color: #aaa;
+    }
+
+    .pricing-card .amount {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    .pricing-card .period {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 16px;
+    }
+
+    .pricing-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      text-align: left;
+    }
+
+    .pricing-card ul li {
+      font-size: 13px;
+      padding: 5px 0;
+      color: #666;
+    }
+
+    .pricing-card.highlight ul li {
+      color: #ccc;
+    }
+
+    .pricing-card ul li::before {
+      content: "✓ ";
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    .pricing-card button {
+      width: 100%;
+      padding: 10px;
+      background-color: transparent;
+      border: 2px solid #333;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .pricing-card.highlight button {
+      border-color: white;
+      color: white;
+    }
+
+
+    /* ========================
+       5. TESTIMONIAL CARD
+    ======================== */
+    .testimonial-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 24px;
+      width: 280px;
+    }
+
+    .testimonial-card .stars {
+      color: #f5a623;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .testimonial-card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+      font-style: italic;
+      margin: 0 0 16px;
+    }
+
+    .testimonial-card .author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .testimonial-card .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #667eea;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .testimonial-card .author-info .name {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .testimonial-card .author-info .role {
+      font-size: 12px;
+      color: #aaa;
+    }
+
+
+    /* ========================
+       6. STATS CARD
+    ======================== */
+    .stats-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      width: 160px;
+    }
+
+    .stats-card .icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .stats-card .value {
+      font-size: 28px;
+      font-weight: bold;
+      color: #1a1a2e;
+    }
+
+    .stats-card .label {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .stats-card .trend {
+      font-size: 12px;
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    .stats-card .trend.down {
+      color: #ef4444;
+    }
+
+
+    /* ========================
+       7. NOTIFICATION CARD
+    ======================== */
+    .notification-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 300px;
+      overflow: hidden;
+    }
+
+    .notification-card .notif-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid #eee;
+      font-weight: bold;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .notification-card .badge {
+      background-color: #ef4444;
+      color: white;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    .notif-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid #f5f5f5;
+    }
+
+    .notif-item.unread {
+      background-color: #f0f6ff;
+    }
+
+    .notif-item .notif-icon {
+      font-size: 22px;
+    }
+
+    .notif-item .notif-text {
+      font-size: 13px;
+      color: #444;
+      line-height: 1.4;
+    }
+
+    .notif-item .notif-time {
+      font-size: 11px;
+      color: #aaa;
+      margin-top: 3px;
+    }
+
+
+    /* ========================
+       8. RECIPE CARD
+    ======================== */
+    .recipe-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 240px;
+      overflow: hidden;
+    }
+
+    .recipe-card .recipe-image {
+      width: 100%;
+      height: 130px;
+      background-color: #fff0d6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 52px;
+    }
+
+    .recipe-card .recipe-info {
+      padding: 14px;
+    }
+
+    .recipe-card h3 {
+      font-size: 15px;
+      margin: 0 0 6px;
+    }
+
+    .recipe-card p {
+      font-size: 13px;
+      color: #888;
+      margin: 0 0 12px;
+      line-height: 1.4;
+    }
+
+    .recipe-card .recipe-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 12px;
+      color: #666;
+      align-items: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>HTML & CSS Practice Cards</h1>
+
+
+  <!-- 1. Profile Card -->
+  <div class="section">
+    <h2>01 — Profile Card</h2>
+    <div class="row">
+
+      <div class="profile-card">
+        <img src="https://i.pravatar.cc/80?img=1" alt="avatar" />
+        <h3>Sara Mitchell</h3>
+        <p>UI/UX Designer</p>
+        <button>Follow</button>
+      </div>
+
+      <div class="profile-card">
+        <img src="https://i.pravatar.cc/80?img=3" alt="avatar" />
+        <h3>James Park</h3>
+        <p>Full-Stack Developer</p>
+        <button>Follow</button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 2. Product Card -->
+  <div class="section">
+    <h2>02 — Product Card</h2>
+    <div class="row">
+
+      <div class="product-card">
+        <div class="product-image">👟</div>
+        <div class="product-info">
+          <h3>Air Runner Pro</h3>
+          <div class="price">$89</div>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">🎧</div>
+        <div class="product-info">
+          <h3>SoundWave Studio</h3>
+          <div class="price">$149</div>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 3. Blog Post Card -->
+  <div class="section">
+    <h2>03 — Blog Post Card</h2>
+    <div class="row">
+
+      <div class="blog-card">
+        <div class="blog-image">🌐</div>
+        <div class="blog-info">
+          <div class="tag">Web Dev</div>
+          <h3>CSS Grid vs Flexbox: When to Use Which</h3>
+          <div class="meta">Alice W. · May 2, 2026 · 5 min read</div>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-image" style="background-color: #fff0d6;">🤖</div>
+        <div class="blog-info">
+          <div class="tag" style="color: #e67e00;">AI</div>
+          <h3>Getting Started with LLMs in Your Side Projects</h3>
+          <div class="meta">Ben K. · Apr 28, 2026 · 8 min read</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 4. Pricing Card -->
+  <div class="section">
+    <h2>04 — Pricing Card</h2>
+    <div class="row">
+
+      <div class="pricing-card">
+        <div class="plan">Free</div>
+        <div class="amount">$0</div>
+        <div class="period">per month</div>
+        <ul>
+          <li>5 Projects</li>
+          <li>2 GB Storage</li>
+          <li>Email Support</li>
+        </ul>
+        <button>Get Started</button>
+      </div>
+
+      <div class="pricing-card highlight">
+        <div class="plan">Pro</div>
+        <div class="amount">$19</div>
+        <div class="period">per month</div>
+        <ul>
+          <li>Unlimited Projects</li>
+          <li>50 GB Storage</li>
+          <li>Priority Support</li>
+        </ul>
+        <button>Get Started</button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 5. Testimonial Card -->
+  <div class="section">
+    <h2>05 — Testimonial Card</h2>
+    <div class="row">
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Hands down the best tool I've used this year. It cut our time in half and is incredibly intuitive."</p>
+        <div class="author">
+          <div class="avatar">M</div>
+          <div class="author-info">
+            <div class="name">Maria Chen</div>
+            <div class="role">CTO at Stackify</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"I was skeptical at first, but the results speak for themselves. Our team adopted it in a day."</p>
+        <div class="author">
+          <div class="avatar" style="background-color: #f5576c;">D</div>
+          <div class="author-info">
+            <div class="name">David Osei</div>
+            <div class="role">Lead Engineer at Nova</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 6. Stats Card -->
+  <div class="section">
+    <h2>06 — Stats Card</h2>
+    <div class="row">
+
+      <div class="stats-card">
+        <div class="icon">📈</div>
+        <div class="value">84.2k</div>
+        <div class="label">Total Users</div>
+        <div class="trend">▲ 12.5% this month</div>
+      </div>
+
+      <div class="stats-card">
+        <div class="icon">📦</div>
+        <div class="value">1,248</div>
+        <div class="label">Orders</div>
+        <div class="trend down">▼ 3.2% this month</div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 7. Notification Card -->
+  <div class="section">
+    <h2>07 — Notification Card</h2>
+    <div class="row">
+
+      <div class="notification-card">
+        <div class="notif-header">
+          Notifications
+          <span class="badge">2 new</span>
+        </div>
+        <div class="notif-item unread">
+          <div class="notif-icon">❤️</div>
+          <div>
+            <div class="notif-text"><strong>Sara</strong> liked your photo.</div>
+            <div class="notif-time">2 minutes ago</div>
+          </div>
+        </div>
+        <div class="notif-item unread">
+          <div class="notif-icon">💬</div>
+          <div>
+            <div class="notif-text"><strong>James</strong> commented on your post.</div>
+            <div class="notif-time">15 minutes ago</div>
+          </div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon">📦</div>
+          <div>
+            <div class="notif-text">Your order <strong>#4821</strong> has been shipped.</div>
+            <div class="notif-time">2 days ago</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notification-card">
+        <div class="notif-header">
+          Notifications
+          <span class="badge">0</span>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon">🔔</div>
+          <div>
+            <div class="notif-text">Your subscription renews in <strong>3 days</strong>.</div>
+            <div class="notif-time">Yesterday</div>
+          </div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon">✅</div>
+          <div>
+            <div class="notif-text">Your profile is <strong>100% complete</strong>.</div>
+            <div class="notif-time">3 days ago</div>
+          </div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon">🎉</div>
+          <div>
+            <div class="notif-text">Welcome to the platform! Get started now.</div>
+            <div class="notif-time">1 week ago</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- 8. Recipe Card -->
+  <div class="section">
+    <h2>08 — Recipe Card</h2>
+    <div class="row">
+
+      <div class="recipe-card">
+        <div class="recipe-image">🍝</div>
+        <div class="recipe-info">
+          <h3>Spaghetti Carbonara</h3>
+          <p>Creamy pasta with pancetta, eggs, and parmesan.</p>
+          <div class="recipe-meta">
+            <span>⏱ 20 min</span>
+            <span>👤 2 servings</span>
+            <span>🔥 620 kcal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-card">
+        <div class="recipe-image" style="background-color: #d6f5e3;">🥗</div>
+        <div class="recipe-info">
+          <h3>Avocado Mango Salad</h3>
+          <p>Fresh tropical salad with lime dressing and mint.</p>
+          <div class="recipe-meta">
+            <span>⏱ 10 min</span>
+            <span>👤 4 servings</span>
+            <span>🔥 280 kcal</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+</body>
+</html>
